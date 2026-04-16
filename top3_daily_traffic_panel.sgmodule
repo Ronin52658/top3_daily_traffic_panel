@@ -5,4 +5,5 @@
 #!system=ios
 
 [Panel]
-Top3 Daily Traffic Nodes = script-name=/root/surge/top3_daily_traffic_panel.js,update-interval=300
+Top3 Daily Traffic Nodes = script-name=https://raw.githubusercontent.com/Ronin52658/top3_daily_traffic_panel/main/top3_daily_traffic_panel.js,update-interval=300
+
