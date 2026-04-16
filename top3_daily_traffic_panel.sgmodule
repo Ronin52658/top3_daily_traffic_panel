@@ -1,0 +1,8 @@
+#!name=Top3 Daily Traffic Nodes Panel
+#!desc=Surge iOS panel module showing the three nodes with the highest daily traffic usage
+#!author=OpenClaw / 小可乐
+#!homepage=https://docs.openclaw.ai
+#!system=ios
+
+[Panel]
+Top3 Daily Traffic Nodes = script-name=/root/surge/top3_daily_traffic_panel.js,update-interval=300
